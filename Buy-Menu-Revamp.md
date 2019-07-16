@@ -1,4 +1,4 @@
-# The following is a rundown of my proposed buy menu revamp. Please feel free to comment here or in discord with suggestions and changes. At the end of the page are a few questions that need answering and details that need filling in.
+## The following is a rundown of my proposed buy menu revamp. Please feel free to comment here or in discord with suggestions and changes. At the end of the page are a few questions that need answering and details that need filling in.
 
 1. Open buy menu and see faction picker view -> button for each faction as well as a button to change the craft at the top somewhere. If you've got a specific faction set (either cause you bought from them last time you opened the menu and maybe hit a buy and save faction button or something, or cause they're your metagame team, skip this step). Clicking the craft would take you to a screen like in 2 but showing craft.
 
