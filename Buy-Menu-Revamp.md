@@ -22,7 +22,9 @@ Also, in all the screens where you select stuff there should be a checkbox to sh
 
 2. For presets, they should work as follows: There are 5 (or some number) of categories of presets, you go to presets you see these categories and have to select one to advance. There you can see all the presets in that category in a more compact view showing numbers of actors, weapons, etc. possibly with icons. Additionally, you'll be able to pick a random preset for when speed is of the essence. In this view you can also see what's currently in your cart and choose to save it as a preset in this category, or remove the last preset in this category (if we still want this). If you select one of the presets it'll open a more expanded view similar to the equipment view (page 3) so you can see exactly what's in it, clear it and possibly modify it. At the bottom of this view you'll have a button to add the selected preset to the bottom of the cart or to overwrite the cart and just put this.
 
-3. In addition to the normal buy menu pie button, there'll be a quick-buy preset button which opens another menu (maybe a pie menu, maybe a very modified buy menu) that lets you pick a category and get a random preset in it so you can order quickly.
+3. In addition to the normal buy menu pie button, there'll be a quick-buy preset button which opens another menu (maybe a pie menu, maybe a very modified buy menu) that lets you pick a category and get a random preset in it so you can order quickly. This would only pick ones you can afford to not make things confusing, and each category would only be pickable if you have a preset in there that you can afford.
+
+4. Crafts won't be part of presets. For the quick menu this means either it'll have to figure one out or you'll have to pick it (I prefer the former). Possibly if your order can't fit in the current craft the menu should swap to one in your available techs that it can fit in? Alternatively, maybe crafts do get saved with presets for this usage only.
 ***
 ### Additional notes and musings
 1. 
