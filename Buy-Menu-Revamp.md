@@ -28,3 +28,5 @@ Also, in all the screens where you select stuff there should be a checkbox to sh
 ***
 ### Additional notes and musings
 1. The cart window as it exists right now will either not be shown or it'll be better organized with (hopefully collapsible) indented branch style so you can easily see what's sitting directly in your craft vs in each actor's inventory. As said though, may remove this in favour of just having the order confirmation screen (page 4), depends how it feels to not have a cart to look through.
+
+2. You shouldn't be able to add things to the cart when it'd put you over your actor/mass limit.
