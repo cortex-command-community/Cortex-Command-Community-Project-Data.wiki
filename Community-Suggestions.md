@@ -28,6 +28,6 @@
 
 * Make maps higher and longer
 
-* Make the pacing of the game slower and more strategic, through for example increasing arrival times, making gold gathering slower, making maps bigger and slower to traverse etc.
+* Make the pacing of the game slower and more strategic, through for example increasing arrival times, making gold gathering slower, making units more expensive, making maps bigger and slower to traverse etc.
 
-* Improve AA drones, make so that the AI respects them and tries to not get in range of one when calling in air units.
+* Improve AA drones, make so that the AI respects them and tries to not get in range of one when calling in air units. Make destroying one with debree from a ship completly unviable, either by nerfing debree or making transport much more expensive.
