@@ -19,3 +19,5 @@
 * Make terrain have shrapnel/small gibs from its damage. Gravity could also be relevant. This may be difficult or impossible but it sure would be cool.
 
 * Allow materials to slow down projectiles while still being easily penetrated - e.g. water/sand.
+
+* Add AI boxes, a separate unit that menages the AI of your troops. It has a limited range, and a cap on how many units it can operate at once. If not present or destroyed, units go offline besides the one you are controlling at the momement directly.
