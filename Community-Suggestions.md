@@ -4,6 +4,8 @@
 
 * Better designed bunkers with better vertical protection. Partly solved by stronger materials and tougher doors. Useful point for auto-generated bunkers if that happens. Possibly make it so special 1-use bunker breaching tools are required and/or so bunkers can be easily repaired after a breach.
 
+* Add an option to repair modules that have been destroyed in edit mode, proportional to how much is left of them.
+
 * Module removal in activity edit mode, at least for modules placed during this opening of edit mode.
 
 * Need to lessen the power of bullet hoses. Maybe make smgs have less range and ars fire slower? Maybe make smg caliber ammo less penetrative so it has to hit flesh to do damage? Maybe make it so low caliber weapons will do weaker wounds than heavier caliber weapons (different levels of wounds) - this should be handled by entrance/exit wounds probably. Maybe make it so you can only stack a limited number of actors in an area? Maybe this is improved by other stuff that encourages smaller and/or more specialized squads?
@@ -20,4 +22,12 @@
 
 * Allow materials to slow down projectiles while still being easily penetrated - e.g. water/sand.
 
-* Add AI boxes, a separate unit that menages the AI of your troops. It has a limited range, and a cap on how many units it can operate at once. If not present or destroyed, units go offline besides the one you are controlling at the momement directly.
+* Add CPU boxes, a separate unit that menages the AI of your troops. It has a limited range, and a cap on how many units it can operate at once. If not present or destroyed, units go offline besides the one you are controlling at the momement directly.
+
+*Decrease terrain degradation
+
+* Make maps higher and longer
+
+* Make the pacing of the game slower and more strategic, through for example increasing arrival times, making gold gathering slower, making maps bigger and slower to traverse etc.
+
+* Improve AA drones, make so that the AI respects them and tries to not get in range of one when calling in air units.
