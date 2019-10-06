@@ -1,14 +1,12 @@
-* Better walking, physics, etc.
+* Better walking, MO-MO collisions, physics, etc.
 
 * Better LZs/map design. Maybe solved partly by more non-wrapping maps?
 
 * Better designed bunkers with better vertical protection. Partly solved by stronger materials and tougher doors. Useful point for auto-generated bunkers if that happens. Possibly make it so special 1-use bunker breaching tools are required and/or so bunkers can be easily repaired after a breach.
 
-* Add an option to repair modules that have been destroyed in edit mode, proportional to how much is left of them.
+* Add an option to repair modules that have been destroyed in edit mode, with cost proportional to how much is left of them.
 
 * Module removal in activity edit mode, at least for modules placed during this opening of edit mode.
-
-* Need to lessen the power of bullet hoses. Maybe make smgs have less range and ars fire slower? Maybe make smg caliber ammo less penetrative so it has to hit flesh to do damage? Maybe make it so low caliber weapons will do weaker wounds than heavier caliber weapons (different levels of wounds) - this should be handled by entrance/exit wounds probably. Maybe make it so you can only stack a limited number of actors in an area? Maybe this is improved by other stuff that encourages smaller and/or more specialized squads?
 
 * Fix cloud parallax issues
 
@@ -22,7 +20,7 @@
 
 * Allow materials to slow down projectiles while still being easily penetrated - e.g. water/sand.
 
-* Add CPU boxes, a separate unit that menages the AI of your troops. It has a limited range, and a cap on how many units it can operate at once. If not present or destroyed, units go offline besides the one you are controlling at the momement directly.
+* Add CPU boxes, a separate unit that menages the AI of your troops. They would have a limited range, and possibly a cap on how many units it can operate at once. Any units outside of their range (or your main brain's range) would be negatively affected - either their AI would cease to function, or it would be very slow/bad. Possibly also, squads would only work within AI box range. Some units could function autonomously, as mentioned in concept art.
 
 *Decrease terrain degradation
 
@@ -31,3 +29,5 @@
 * Make the pacing of the game slower and more strategic, through for example increasing arrival times, making gold gathering slower, making units more expensive, making maps bigger and slower to traverse etc.
 
 * Improve AA drones, make so that the AI respects them and tries to not get in range of one when calling in air units. Make destroying one with debree from a ship completly unviable, either by nerfing debree or making transport much more expensive.
+
+* Need to lessen the power of bullet hoses. Maybe make smgs have less range and ars fire slower? Maybe make smg caliber ammo less penetrative so it has to hit flesh to do damage? Maybe make it so low caliber weapons will do weaker wounds than heavier caliber weapons (different levels of wounds) - this should be handled by entrance/exit wounds probably. Maybe make it so you can only stack a limited number of actors in an area? Maybe this is improved by other stuff that encourages smaller and/or more specialized squads?
