@@ -47,7 +47,7 @@ function SomeFunction()	 -- ✅
 Some IDEs have an option to replace tabs with spaces and vice-versa.  
 Make sure that you are really creating a Tab character when pressing the Tab key!
 
-#### 6. Spacing Around Symbols (`, == = + - * /`) - Spaced out except for `/`
+#### 6. Spacing Around Symbols (`, == = + - * / ^`) - Spaced out except for `/` and `^`
 ```lua
 x=y+z;     -- ❌
 x = y + z; -- ✅
@@ -60,6 +60,9 @@ x = y * z; -- ✅
 
 x=y / z; -- ❌
 x = y/z; -- ✅
+
+x=y ^ z; -- ❌
+x = y^z; -- ✅
 
 x=a*(y+z);       -- ❌
 x = a * (y + z); -- ✅
