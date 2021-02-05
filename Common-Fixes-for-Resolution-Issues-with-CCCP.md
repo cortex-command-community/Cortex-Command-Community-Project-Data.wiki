@@ -9,6 +9,9 @@ The most common window setup for the game that let's you play in fullscreen is a
 
 - In your game directory, find `Base.rte/Settings.ini`, and open the file using a text editor of your choice (eg, Notepad++, Sublime Text 3).
   <details><summary>Example:</summary>
+
+  ![Base.rte Settings Path](https://imgur.com/3Z71RWN)
+
   </details>
 - Under display settings, set `ResolutionX` and `ResolutionY` to *half* the resolution of your display (or of your system if it's not the same), and set the `ResolutionMultiplier` to `2`. For example, my display resolution is `1920 x 1080`, so my `ResolutionX = 960` and my `ResolutionY = 540`.
   <details><summary>Example:</summary>
