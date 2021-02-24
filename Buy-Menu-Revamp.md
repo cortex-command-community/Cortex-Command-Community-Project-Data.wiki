@@ -15,7 +15,9 @@ Also, in all the screens where you select stuff there should be a checkbox to sh
 
 2. This was put together before weegee's added owned and prohibited items. Obviously it'll need to adhere to this but should owned items display very differently and should prohibited items be visible in some way?
 
-3. What am I missing, what should be changed, etc? I also generally tend to think about mouse and keyboard but this also has to be user-friendly for controller users and keyboard users.
+3. For craft with 0 passenger limit or 0 mass limit, things should function differently. No actor screens should show up for craft with that can't hold passengers, and buying crafts with 0 mass limit should be very quick and simple, since there's nothing you can do with their contents.
+
+4. What am I missing, what should be changed, etc? I also generally tend to think about mouse and keyboard but this also has to be user-friendly for controller users and keyboard users.
 ***
 ### Feedback based on suggestions
 1. Add a button to copy the last actor and equipment from the buy menu. Probably on the actor item picker view (screen 2).
