@@ -13,3 +13,19 @@ The same coalition medium would have 0 BaseEM and 100 MaxEM, an EMMultiplier of 
 The same imperatus combat robot might have 0 BaseEM and 100 MaxEM, an EMMultiplier of 2 and an EMDamageMultiplier of 1 - this would make them particularly vulnerable to EM damage, even taking actual damage from it
 
 Additional complexity could be added with cooldown rates and stuff.
+
+***
+  
+> Further discussion on whether we should allow fully customizable damage types
+
+I thought about whether it should be extendable or not and I kinda don't think it should. Obviously it should be accessible and manipulable through lua, but I'm not sure I agree that one should be able to define custom damage types.
+E.g. if we I had Acid damage and you had ac1d damage they're totally separate.
+
+
+***
+
+> Further discussion on whether we should have like 8 different damage types
+
+pawn - regarding damage types, I don't know why we need 10 or 12 or whatever it is warfarm has. I feel like it gets too complex for a game like cc. If you guys think otherwise, please explain why there should be more.
+yeah, maybe there's justification for a 3rd/5th damage type, which is akin to emp but for non-robot
+I think if we start doing 10 damage types and trying to rock paper scissors them we're gonna run into what cave said though, and it'll feel super arbitrary and lame
