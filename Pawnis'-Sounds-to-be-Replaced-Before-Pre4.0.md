@@ -1,7 +1,11 @@
-This is an evergreen document of sounds that need to be replaced before we can release Pre4.0. It includes every sound Pawnis added (hopefully) as well as where that sound is used. As we find replacements for each sound, said sound will be struck through so it's clear that we no longer need to worry about replacing it.
+This is an evergreen document of sounds that need to be replaced before we can release Pre4.0. It includes every sound Pawnis added (hopefully) as well as where that sound is used. As we find replacements for each sound, said sound will be struck through so it's clear that we no longer need to worry about replacing it. Sounds that are currently unused will probably just be deleted, though I can't say if there were plans for some of them to be used in the near future.
 
 When replacing sounds, please be sure to mix/balance/whatever them so they're roughly as loud as they sounds you're replacing. That way they'll continue to make sense ingame. After that, just post the sound you're using in the #project-audio channel with the filepath for the sound you're replacing.
 Currently, the final decision makers on whether we use a given sound replacement are 4zK and MaximDude.
+
+This is our current list of sound resources. If you know any others (free or not unreasonably expensive) please post in discord and they'll be added here:
+* https://sonniss.com/gameaudiogdc
+* https://www.fesliyanstudios.com/royalty-free-sound-effects-download/gun-shooting-300
 
 Also, I just wanna note - I know this looks like a lot of sounds (and it is), but it's not as bad as it seems:
 * A lot of things are variations on the same firing sound, and we don't actually need this many variations (though it's certainly not bad to have).
