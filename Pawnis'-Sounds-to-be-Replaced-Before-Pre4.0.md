@@ -983,7 +983,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	
 	
 # Ronin.rte
-### Devices/Explosives/MolotovCocktail/Sounds
+### ~~Devices/Explosives/MolotovCocktail/Sounds~~ - All done, thanks moss
 	Ronin.rte/Devices/Explosives/MolotovCocktail/Sounds/Light.flac
 	Ronin.rte/Devices/Explosives/MolotovCocktail/Sounds/Molotov1.flac
 	
