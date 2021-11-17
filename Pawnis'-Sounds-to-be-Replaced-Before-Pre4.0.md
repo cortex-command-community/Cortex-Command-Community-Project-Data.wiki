@@ -6,6 +6,7 @@ Currently, the final decision makers on whether we use a given sound replacement
 This is our current list of sound resources. If you know any others (free or not unreasonably expensive) please post in discord and they'll be added here:
 * https://sonniss.com/gameaudiogdc
 * https://www.fesliyanstudios.com/royalty-free-sound-effects-download/gun-shooting-300
+* https://www.stillnorthmedia.com/libraries
 
 Also, I just wanna note - I know this looks like a lot of sounds (and it is), but it's not as bad as it seems:
 * A lot of things are variations on the same firing sound, and we don't actually need this many variations (though it's certainly not bad to have).
@@ -956,7 +957,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Imperatus.rte/Devices/Weapons/Marauder/Marauder.ini
 	
 	
-### Devices/Weapons/Mauler/Sounds
+### Devices/Weapons/Mauler/Sounds - Fire sounds probably done, thanks Bhijn. Reload sounds not done.
 	Imperatus.rte/Devices/Weapons/Mauler/Sounds/Fire1.flac
 	Imperatus.rte/Devices/Weapons/Mauler/Sounds/Fire2.flac
 	Imperatus.rte/Devices/Weapons/Mauler/Sounds/Fire3.flac
