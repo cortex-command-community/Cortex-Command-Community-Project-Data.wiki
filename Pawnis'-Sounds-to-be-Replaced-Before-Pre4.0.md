@@ -417,12 +417,12 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	
 	
 # Browncoats.rte
-### Devices/Tools/Blowtorch/Sounds
-	Browncoats.rte/Devices/Tools/Blowtorch/Sounds/End.flac
-	Browncoats.rte/Devices/Tools/Blowtorch/Sounds/Loop.flac
+### Devices/Tools/Blowtorch/Sounds - Start, Loop and End sounds done, thanks Bhijn. Reload sounds not done.
+	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/End.flac
+	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/Loop.flac
 	Browncoats.rte/Devices/Tools/Blowtorch/Sounds/ReloadEnd.flac
 	Browncoats.rte/Devices/Tools/Blowtorch/Sounds/ReloadStart.flac
-	Browncoats.rte/Devices/Tools/Blowtorch/Sounds/Start.flac
+	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/Start.flac
 	
 	Used in:
 		Devices/Tools/Blowtorch/Blowtorch.ini
@@ -959,10 +959,10 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Imperatus.rte/Devices/Weapons/Marauder/Marauder.ini
 	
 	
-### Devices/Weapons/Mauler/Sounds - Fire sounds probably done, thanks Bhijn. Reload sounds not done.
-	Imperatus.rte/Devices/Weapons/Mauler/Sounds/Fire1.flac
-	Imperatus.rte/Devices/Weapons/Mauler/Sounds/Fire2.flac
-	Imperatus.rte/Devices/Weapons/Mauler/Sounds/Fire3.flac
+### Devices/Weapons/Mauler/Sounds - Fire sounds done, thanks Bhijn. Reload sounds not done.
+	DONE - Imperatus.rte/Devices/Weapons/Mauler/Sounds/Fire1.flac
+	DONE - Imperatus.rte/Devices/Weapons/Mauler/Sounds/Fire2.flac
+	DONE - Imperatus.rte/Devices/Weapons/Mauler/Sounds/Fire3.flac
 	Imperatus.rte/Devices/Weapons/Mauler/Sounds/ReloadEnd.flac
 	Imperatus.rte/Devices/Weapons/Mauler/Sounds/ReloadStart.flac
 	
@@ -987,8 +987,8 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	
 # Ronin.rte
 ### ~~Devices/Explosives/MolotovCocktail/Sounds~~ - All done, thanks moss
-	Ronin.rte/Devices/Explosives/MolotovCocktail/Sounds/Light.flac
-	Ronin.rte/Devices/Explosives/MolotovCocktail/Sounds/Molotov1.flac
+	DONE - Ronin.rte/Devices/Explosives/MolotovCocktail/Sounds/Light.flac
+	DONE - Ronin.rte/Devices/Explosives/MolotovCocktail/Sounds/Molotov1.flac
 	
 	Used in:
 		Ronin.rte/Devices/Explosives/MolotovCocktail/MolotovCocktail.ini
