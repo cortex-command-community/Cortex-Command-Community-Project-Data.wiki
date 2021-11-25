@@ -9,6 +9,10 @@ This is our current list of sound resources. If you know any others (free or not
 * https://www.stillnorthmedia.com/libraries
 * https://youtu.be/I8JtENJ-OA8
 * https://youtu.be/6fYjpsE4ASg
+* https://freesound.org/browse/
+* https://www.zapsplat.com/sound-effect-categories/
+* https://www.airbornesound.com/sound-effects-library/free-sound-effects/
+* https://gamesounds.xyz/
 
 Also, I just wanna note - I know this looks like a lot of sounds (and it is), but it's not as bad as it seems:
 * A lot of things are variations on the same firing sound, and we don't actually need this many variations (though it's certainly not bad to have).
