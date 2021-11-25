@@ -175,11 +175,11 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Base.rte/Sounds.ini
 
 
-### Penetration/Flesh/ClothedFlesh
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact1.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact2.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact3.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact4.flac
+### Penetration/Flesh/ClothedFlesh - HeadImpact sounds done, thanks moss.
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact1.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact2.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact3.flac
+	REMOVED - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact4.flac
 	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact1.flac
 	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact2.flac
 	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact3.flac
@@ -421,7 +421,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	
 	
 # Browncoats.rte
-### Devices/Tools/Blowtorch/Sounds - Start, Loop and End sounds done, thanks Bhijn. Reload sounds not done.
+### Devices/Tools/Blowtorch/Sounds - Start, Loop and End sounds done, thanks moss. Reload sounds not done.
 	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/End.flac
 	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/Loop.flac
 	Browncoats.rte/Devices/Tools/Blowtorch/Sounds/ReloadEnd.flac
