@@ -421,7 +421,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	
 	
 # Browncoats.rte
-### Devices/Tools/Blowtorch/Sounds - Start, Loop and End sounds done, thanks moss. Reload sounds not done.
+### ~~Devices/Tools/Blowtorch/Sounds~~ - All done, thanks moss
 	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/End.flac
 	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/Loop.flac
 	Browncoats.rte/Devices/Tools/Blowtorch/Sounds/ReloadEnd.flac
