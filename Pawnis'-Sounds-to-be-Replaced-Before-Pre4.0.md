@@ -175,25 +175,25 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Base.rte/Sounds.ini
 
 
-### Penetration/Flesh/ClothedFlesh - HeadImpact sounds done, thanks moss.
+### ~~Penetration/Flesh/ClothedFlesh~~ - All done, thanks moss.
 	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact1.flac
 	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact2.flac
 	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact3.flac
 	REMOVED - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/HeadImpact4.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact1.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact2.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact3.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact4.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact5.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact6.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact7.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact1.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact2.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact3.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact4.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact5.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact6.flac
-	Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact7.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact1.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact2.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact3.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact4.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact5.flac
+	REMOVED - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact6.flac
+	REMOVED - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/LimbImpact7.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact1.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact2.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact3.flac
+	DONE - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact4.flac
+	REMOVED - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact5.flac
+	REMOVED - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact6.flac
+	REMOVED - Base.rte/Sounds/Penetration/Flesh/ClothedFlesh/TorsoImpact7.flac
 	
 	Used in:
 		Base.rte/Sounds.ini
@@ -421,11 +421,11 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	
 	
 # Browncoats.rte
-### ~~Devices/Tools/Blowtorch/Sounds~~ - All done, thanks moss
+### ~~Devices/Tools/Blowtorch/Sounds~~ - All done, thanks moss.
 	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/End.flac
 	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/Loop.flac
-	Browncoats.rte/Devices/Tools/Blowtorch/Sounds/ReloadEnd.flac
-	Browncoats.rte/Devices/Tools/Blowtorch/Sounds/ReloadStart.flac
+	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/ReloadEnd.flac
+	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/ReloadStart.flac
 	DONE - Browncoats.rte/Devices/Tools/Blowtorch/Sounds/Start.flac
 	
 	Used in:
@@ -990,7 +990,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	
 	
 # Ronin.rte
-### ~~Devices/Explosives/MolotovCocktail/Sounds~~ - All done, thanks moss
+### ~~Devices/Explosives/MolotovCocktail/Sounds~~ - All done, thanks moss.
 	DONE - Ronin.rte/Devices/Explosives/MolotovCocktail/Sounds/Light.flac
 	DONE - Ronin.rte/Devices/Explosives/MolotovCocktail/Sounds/Molotov1.flac
 	
