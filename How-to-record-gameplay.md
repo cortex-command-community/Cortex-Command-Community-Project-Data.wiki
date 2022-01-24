@@ -75,6 +75,7 @@ Webm is close with a size of 105 KB and CRF 63/63.
 https://user-images.githubusercontent.com/32989873/150702867-7d85e227-303b-4c5e-b333-fc5e409f5e69.mp4
 
 But if we want to know which is better, we just change the MP4's CRF to 47/51 so it's 108 KB, which is close enough to the Webm's 105 KB.
-The MP4 looks significantly worse than the Webm for the same size.
+
+The MP4 looks significantly worse than the Webm for the same size, which means the Webm format is the superior choice (needs more testing:tm:).
 
 https://user-images.githubusercontent.com/32989873/150702881-cbb6f4eb-c13c-4aa9-bc27-f84ac0533ba2.mp4
