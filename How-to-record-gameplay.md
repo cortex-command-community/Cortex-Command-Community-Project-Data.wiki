@@ -66,7 +66,7 @@ WebM has a max CRF value of 63, instead of 51.
 
 ## WebM vs MP4
 
-MP4 has the lowest size of 76 KB with CRF 51/51.
+MP4 has the lowest size of 76 KB for my recording with CRF 51/51.
 
 https://user-images.githubusercontent.com/32989873/150702907-48c75cef-fa86-4c03-9f13-2be51669773a.mp4
 
