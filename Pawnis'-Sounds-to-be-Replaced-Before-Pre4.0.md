@@ -1325,7 +1325,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Techion.rte/Devices/Weapons/GigaPulsar/GigaPulsar.ini
 	
 	
-### Devices/Weapons/MicroPulsar/Sounds - NOT ACTUALLY USED
+### ~~Devices/Weapons/MicroPulsar/Sounds~~ - All done, thanks Gosts.
 	Techion.rte/Devices/Weapons/MicroPulsar/Sounds/Fire1.flac
 	Techion.rte/Devices/Weapons/MicroPulsar/Sounds/Fire2.flac
 	Techion.rte/Devices/Weapons/MicroPulsar/Sounds/Fire3.flac
@@ -1347,7 +1347,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Techion.rte/Devices/Weapons/NanoRifle/NanoRifle.ini
 	
 	
-### Devices/Weapons/Nucleo/Sounds
+### ~~Devices/Weapons/Nucleo/Sounds~~ - All done, thanks Gosts.
 	Techion.rte/Devices/Weapons/Nucleo/Sounds/Fire1.flac
 	Techion.rte/Devices/Weapons/Nucleo/Sounds/Fire2.flac
 	Techion.rte/Devices/Weapons/Nucleo/Sounds/Fire3.flac
@@ -1374,7 +1374,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Techion.rte/Devices/Weapons/NucleoSwarm/NucleoSwarm.ini
 	
 	
-### Devices/Weapons/PulseRifle/Sounds
+### ~~Devices/Weapons/PulseRifle/Sounds~~ - All done, thanks Gosts.
 	Techion.rte/Devices/Weapons/PulseRifle/Sounds/Fire1.flac
 	Techion.rte/Devices/Weapons/PulseRifle/Sounds/Fire2.flac
 	Techion.rte/Devices/Weapons/PulseRifle/Sounds/Fire3.flac
