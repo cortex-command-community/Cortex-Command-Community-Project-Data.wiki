@@ -1,3 +1,5 @@
+Important Update: Most Pawnis sounds have now been replaced with old versions. However I'm keeping this document alive so we can replace them with newer, better sounds over time.
+
 This is an evergreen document of sounds that need to be replaced before we can release Pre4.0. It includes every sound Pawnis added (hopefully) as well as where that sound is used. As we find replacements for each sound, said sound will be struck through so it's clear that we no longer need to worry about replacing it. Sounds that are currently unused will probably just be deleted, though I can't say if there were plans for some of them to be used in the near future.
 
 When replacing sounds, please be sure to mix/balance/whatever them so they're roughly as loud as they sounds you're replacing. That way they'll continue to make sense ingame. After that, just post the sound you're using in the #project-audio channel with the filepath for the sound you're replacing.
