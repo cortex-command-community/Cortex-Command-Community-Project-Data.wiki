@@ -770,8 +770,8 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	Dummy.rte/Devices/Weapons/BlasterRifle/Sounds/Fire1.flac
 	Dummy.rte/Devices/Weapons/BlasterRifle/Sounds/Fire2.flac
 	Dummy.rte/Devices/Weapons/BlasterRifle/Sounds/Fire3.flac
-	Dummy.rte/Devices/Weapons/BlasterRifle/Sounds/ReloadEnd.flac
-	Dummy.rte/Devices/Weapons/BlasterRifle/Sounds/ReloadStart.flac
+	Dummy.rte/Devices/Weapons/BlasterRifle/Sounds/ReloadEnd.flac - Done, thanks Asdi
+	Dummy.rte/Devices/Weapons/BlasterRifle/Sounds/ReloadStart.flac - Done, thanks Asdi
 	
 	Used in:
 		Dummy.rte/Devices/Weapons/BlasterRifle/BlasterRifle.ini
@@ -848,8 +848,8 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	Dummy.rte/Devices/Weapons/Nailgun/Sounds/Fire1.flac
 	Dummy.rte/Devices/Weapons/Nailgun/Sounds/Fire2.flac
 	Dummy.rte/Devices/Weapons/Nailgun/Sounds/Fire3.flac
-	Dummy.rte/Devices/Weapons/Nailgun/Sounds/ReloadEnd.flac
-	Dummy.rte/Devices/Weapons/Nailgun/Sounds/ReloadStart.flac
+	Dummy.rte/Devices/Weapons/Nailgun/Sounds/ReloadEnd.flac - Done, thanks Asdi
+	Dummy.rte/Devices/Weapons/Nailgun/Sounds/ReloadStart.flac - Done, thanks Asdi
 	
 	Used in:
 		Dummy.rte/Devices/Weapons/Nailgun/Nailgun.ini
@@ -882,8 +882,8 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	Dummy.rte/Devices/Weapons/ScoutingRifle/Sounds/Fire1.flac
 	Dummy.rte/Devices/Weapons/ScoutingRifle/Sounds/Fire2.flac
 	Dummy.rte/Devices/Weapons/ScoutingRifle/Sounds/Fire3.flac
-	Dummy.rte/Devices/Weapons/ScoutingRifle/Sounds/ReloadEnd.flac
-	Dummy.rte/Devices/Weapons/ScoutingRifle/Sounds/ReloadStart.flac
+	Dummy.rte/Devices/Weapons/ScoutingRifle/Sounds/ReloadEnd.flac - Done, thanks Asdi
+	Dummy.rte/Devices/Weapons/ScoutingRifle/Sounds/ReloadStart.flac - Done, thanks Asdi
 	
 	Used in:
 		Dummy.rte/Devices/Weapons/ScoutingRifle/ScoutingRifle.ini
