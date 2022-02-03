@@ -500,11 +500,11 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Browncoats.rte/Devices/Weapons/Heatlance/Heatlance.ini
 	
 	
-### Devices/Weapons/Jackhammer/Sounds
+### ~~Devices/Weapons/Jackhammer/Sounds~~ All done, thanks moss.
 	Browncoats.rte/Devices/Weapons/Jackhammer/Sounds/Fire1.flac
 	Browncoats.rte/Devices/Weapons/Jackhammer/Sounds/Fire2.flac
 	Browncoats.rte/Devices/Weapons/Jackhammer/Sounds/Fire3.flac
-	Browncoats.rte/Devices/Weapons/Jackhammer/Sounds/FirstAdd1.flac
+	Browncoats.rte/Devices/Weapons/Jackhammer/Sounds/FirstAdd1.flac - Note, FirstAdds currently use BackBlast sounds.
 	Browncoats.rte/Devices/Weapons/Jackhammer/Sounds/FirstAdd2.flac
 	Browncoats.rte/Devices/Weapons/Jackhammer/Sounds/FirstAdd3.flac
 	Browncoats.rte/Devices/Weapons/Jackhammer/Sounds/ReloadEnd.flac
