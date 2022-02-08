@@ -79,7 +79,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Base.rte/Sounds.ini
 
 
-### Penetration/Armor/MetalChestPlate
+### ~~Penetration/Armor/MetalChestPlate~~ All done, replaced with one sound, by me (Gacyr)
 	Base.rte/Sounds/Penetration/Armor/MetalChestPlate/ChestplateImpact1.flac
 	Base.rte/Sounds/Penetration/Armor/MetalChestPlate/ChestplateImpact2.flac
 	Base.rte/Sounds/Penetration/Armor/MetalChestPlate/ChestplateImpact3.flac
@@ -90,7 +90,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Base.rte/Sounds.ini
 
 
-### Penetration/Armor/MetalHelmet
+### ~~Penetration/Armor/MetalHelmet~~ All done, replaced with one sound, by me (Gacyr)
 	Base.rte/Sounds/Penetration/Armor/MetalHelmet/HelmetImpact1.flac
 	Base.rte/Sounds/Penetration/Armor/MetalHelmet/HelmetImpact2.flac
 	Base.rte/Sounds/Penetration/Armor/MetalHelmet/HelmetImpact3.flac
@@ -1062,7 +1062,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Ronin.rte/Devices/Weapons/AK47/AK47.ini
 	
 	
-### Devices/Weapons/Chainsaw/Sounds
+### ~~Devices/Weapons/Chainsaw/Sounds~~ All done, by me (Gacyr)
 	Ronin.rte/Devices/Weapons/Chainsaw/Sounds/Loop.flac
 	Ronin.rte/Devices/Weapons/Chainsaw/Sounds/Start.flac
 	Ronin.rte/Devices/Weapons/Chainsaw/Sounds/Stop.flac
@@ -1196,7 +1196,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Ronin.rte/Devices/Weapons/MP5K/MP5K.ini
 	
 	
-### Devices/Weapons/RocketPropelledChainsaw/Sounds
+### ~~Devices/Weapons/RocketPropelledChainsaw/Sounds~~ All done, by me (Gacyr)
 	Ronin.rte/Devices/Weapons/RocketPropelledChainsaw/Sounds/Fire1.flac
 	Ronin.rte/Devices/Weapons/RocketPropelledChainsaw/Sounds/Fire2.flac
 	Ronin.rte/Devices/Weapons/RocketPropelledChainsaw/Sounds/Fire3.flac
