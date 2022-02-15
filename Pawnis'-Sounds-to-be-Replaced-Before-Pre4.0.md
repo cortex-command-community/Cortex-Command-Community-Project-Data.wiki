@@ -1025,7 +1025,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Ronin.rte/Devices/Special/Scrambler/Scrambler.ini
 	
 	
-### Devices/Tools/MedicalDartGun/Sounds
+### ~~Devices/Tools/MedicalDartGun/Sounds~~ All done, thanks Moss
 	Ronin.rte/Devices/Tools/MedicalDartGun/Sounds/Fire1.flac
 	Ronin.rte/Devices/Tools/MedicalDartGun/Sounds/Fire2.flac
 	Ronin.rte/Devices/Tools/MedicalDartGun/Sounds/Fire3.flac
