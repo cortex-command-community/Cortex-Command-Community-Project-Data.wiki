@@ -742,7 +742,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	
 	
 # Dummy.rte
-### Devices/Tools/Shielder/Sounds
+### ~~Devices/Tools/Shielder/Sounds~~ All done, by me (Gacyr)
 	Dummy.rte/Devices/Tools/Shielder/Sounds/Fire.flac
 	Dummy.rte/Devices/Tools/Shielder/Sounds/Impact1.flac
 	Dummy.rte/Devices/Tools/Shielder/Sounds/Impact2.flac
