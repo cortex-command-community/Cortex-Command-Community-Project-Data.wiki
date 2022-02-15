@@ -1284,7 +1284,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 	Techion.rte/Actors/Infantry/SilverMan/Sounds/TorsoImpact3.flac
 	
 	
-### Devices/Shared/Sounds
+### ~~Devices/Shared/Sounds~~ All done, thanks Asdi, Moss and Gotcha
 	Techion.rte/Devices/Shared/Sounds/Disintegrate1.flac
 	Techion.rte/Devices/Shared/Sounds/Disintegrate2.flac
 	Techion.rte/Devices/Shared/Sounds/Disintegrate3.flac
