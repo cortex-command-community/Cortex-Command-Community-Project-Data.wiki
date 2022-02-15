@@ -23,7 +23,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 ***
   
 # Base.rte
-### Doors
+### ~~Doors~~ All done, thanks Bhijn and Gotcha
 	Base.rte/Sounds/DoorMoveLoop.flac
 	Base.rte/Sounds/DoorMoveStart.flac
 	Base.rte/Sounds/DoorMoveEnd.flac
