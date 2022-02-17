@@ -68,7 +68,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Uzira.rte\Devices\Explosives\BlueBomb\BlueBomb.ini 
 
 
-### Penetration/Armor/Cloth
+### ~~Penetration/Armor/Cloth~~ All done by me (Gacyr)
 	Base.rte/Sounds/Penetration/Armor/Cloth/ClothArmorImpact1.flac
 	Base.rte/Sounds/Penetration/Armor/Cloth/ClothArmorImpact2.flac
 	Base.rte/Sounds/Penetration/Armor/Cloth/ClothArmorImpact3.flac
@@ -150,7 +150,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Ronin.rte/Devices/Misc/Sandbag/Sandbag.ini
 
 
-### ~~Penetration/Flesh/ArmoredFlesh~~ Done by me (Gacyr). Only LimbImpacts were actually used.
+### ~~Penetration/Flesh/ArmoredFlesh~~ All done by me (Gacyr). Only LimbImpacts were actually used.
 	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/HeadImpact1.flac
 	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/HeadImpact2.flac
 	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/HeadImpact3.flac
