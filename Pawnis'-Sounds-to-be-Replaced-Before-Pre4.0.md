@@ -150,28 +150,28 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Ronin.rte/Devices/Misc/Sandbag/Sandbag.ini
 
 
-### Penetration/Flesh/ArmoredFlesh
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshHeadImpact1.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshHeadImpact2.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshHeadImpact3.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshHeadImpact4.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshHeadImpact5.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshHeadImpact6.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshHeadImpact7.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshLimbImpact1.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshLimbImpact2.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshLimbImpact3.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshLimbImpact4.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshLimbImpact5.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshLimbImpact6.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshLimbImpact7.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshTorsoImpact1.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshTorsoImpact2.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshTorsoImpact3.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshTorsoImpact4.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshTorsoImpact5.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshTorsoImpact6.flac
-	Base.rte/Sounds/Penetration/Flesh/ArmoredFleshTorsoImpact7.flac
+### ~~Penetration/Flesh/ArmoredFlesh~~ Done by me (Gacyr). Only LimbImpacts were actually used.
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/HeadImpact1.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/HeadImpact2.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/HeadImpact3.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/HeadImpact4.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/HeadImpact5.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/HeadImpact6.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/HeadImpact7.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/LimbImpact1.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/LimbImpact2.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/LimbImpact3.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/LimbImpact4.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/LimbImpact5.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/LimbImpact6.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/LimbImpact7.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/TorsoImpact1.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/TorsoImpact2.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/TorsoImpact3.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/TorsoImpact4.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/TorsoImpact5.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/TorsoImpact6.flac
+	Base.rte/Sounds/Penetration/Flesh/ArmoredFlesh/TorsoImpact7.flac
 	
 	Used in:
 		Base.rte/Sounds.ini
