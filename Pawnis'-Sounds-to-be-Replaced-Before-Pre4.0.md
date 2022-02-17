@@ -201,7 +201,7 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Base.rte/Sounds.ini
 
 
-### Penetration/MetalDoor
+### ~~Penetration/MetalDoor~~ All done, thanks to Moss for the gib sounds. I (Gacyr) did the impact sounds.
 	Base.rte/Sounds/Penetration/MetalDoor/MetalDoorGib1.flac
 	Base.rte/Sounds/Penetration/MetalDoor/MetalDoorGib2.flac
 	Base.rte/Sounds/Penetration/MetalDoor/MetalDoorGib3.flac
