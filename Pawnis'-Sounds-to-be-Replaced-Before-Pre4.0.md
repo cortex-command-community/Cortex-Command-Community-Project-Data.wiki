@@ -236,20 +236,14 @@ Also, I just wanna note - I know this looks like a lot of sounds (and it is), bu
 		Base.rte/Sounds.ini
 
 
-### Penetration/Robot
-	Base.rte/Sounds/Penetration/Robot/HeadGib1.flac
-	Base.rte/Sounds/Penetration/Robot/HeadGib2.flac
-	Base.rte/Sounds/Penetration/Robot/HeadGib3.flac
-	Base.rte/Sounds/Penetration/Robot/HeadGib4.flac
-	Base.rte/Sounds/Penetration/Robot/HeadGib5.flac
-	Base.rte/Sounds/Penetration/Robot/HeadGib6.flac
-	Base.rte/Sounds/Penetration/Robot/HeadGib7.flac
-	
-	Used in:
-		Base.rte/Sounds.ini
-
-
-### Penetration/Robot/Generic
+### ~~Penetration/Robot/Generic~~ All done, thanks to Moss and I (Gacyr). Impact sounds were unused.
+	Base.rte/Sounds/Penetration/Robot/Generic/HeadGib1.flac
+	Base.rte/Sounds/Penetration/Robot/Generic/HeadGib2.flac
+	Base.rte/Sounds/Penetration/Robot/Generic/HeadGib3.flac
+	Base.rte/Sounds/Penetration/Robot/Generic/HeadGib4.flac
+	Base.rte/Sounds/Penetration/Robot/Generic/HeadGib5.flac
+	Base.rte/Sounds/Penetration/Robot/Generic/HeadGib6.flac
+	Base.rte/Sounds/Penetration/Robot/Generic/HeadGib7.flac
 	Base.rte/Sounds/Penetration/Robot/Generic/HeadImpact1.flac
 	Base.rte/Sounds/Penetration/Robot/Generic/HeadImpact2.flac
 	Base.rte/Sounds/Penetration/Robot/Generic/HeadImpact3.flac
