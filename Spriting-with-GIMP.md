@@ -22,7 +22,7 @@ CCCP's indexed images however only use 1 byte *per pixel*. This means its images
 
 This is quite limiting because the palette wasn't made very well and misses a lot of normal colors, but it creates the CC look that we all love, and it also means that mods won't ever visually clash too much in style.
 
-The magenta color in the palette's top-left corner is what you use in order to indicate which pixels you want to be transparent.
+The magenta color in the palette's top-left corner is what you use in order to indicate which pixels you want to be transparent in-game.
 
 ![image](https://user-images.githubusercontent.com/32989873/203647086-11bce426-7366-4fab-8a33-0c24fbf96d8e.png)
 
