@@ -94,6 +94,8 @@ Save the image by clicking `Overwrite sprite.png`.
 
 You can close GIMP now. When you get this popup just press `Discard Changes`.
 
-The only reason to use `Save As` is if you care about the GIMP-specific metadata of the image being lost, like layer information.
+The only reason to use `Save As` is if you care about the GIMP-specific metadata of the image being lost, like layer information, but no crucial information is lost if you just press `Discard Changes`.
 
 ![image](https://user-images.githubusercontent.com/32989873/203651255-1b42d720-b8d3-4d81-8103-212969e6537d.png)
+
+Congratulations, you've created your first CCCP sprite! 🎉
