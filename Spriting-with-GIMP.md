@@ -76,7 +76,7 @@ After you're done drawing, make sure to fill in any areas you want to be transpa
 
 ![image](https://user-images.githubusercontent.com/32989873/203650431-1570439c-eaee-4441-a00f-4ed4e27b3197.png)
 
-Click the `Rectangle Select Tool`, or select it by pressing `R`, and select the area of your image that you want to end up in your sprite.
+Click the `Rectangle Select Tool`, or select it by pressing `R`, and select the area of your image that you want to be your sprite.
 
 You can drag the edges and corners of your selected area if you want to change its size.
 
