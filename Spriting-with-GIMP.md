@@ -94,9 +94,9 @@ Now click the `Image` button at the top of GIMP and click `Crop to Selection`.
 
 ![image](https://user-images.githubusercontent.com/32989873/203651988-e2be8da5-4773-47c4-8549-dc46b1055c0b.png)
 
-Save the image by clicking `Overwrite sprite.png`.
+Save the image by clicking on the `File` button at the top of GIMP and clicking `Overwrite sprite.png`.
 
-![image](https://user-images.githubusercontent.com/32989873/203651171-83288f8d-abd8-4f97-8f9e-13b6ca3c5da8.png)
+![image](https://user-images.githubusercontent.com/32989873/203655981-f6d96016-2ae8-45b2-aeaf-fca4f662a3ad.png)
 
 You can close GIMP now. When you get this popup just press `Discard Changes`.
 
