@@ -62,7 +62,13 @@ Click any color in your image. It will show up as the top colored rectangle, whi
 
 ![image](https://user-images.githubusercontent.com/32989873/203649633-3b46674a-e6ad-4eda-a62f-cebe396c23fb.png)
 
-Click the arrow in the top-right of this image to swap your current color with your stored one, and then click a different color in your image.
+Click the arrow in the top-right of this image to swap your current color with your stored one.
+
+![image](https://user-images.githubusercontent.com/32989873/203655426-116db2c5-84b3-46c5-b206-b7ab7ee5aad0.png)
+
+Click a different color in your image.
+
+You have now stored two colors and can quickly swap between them by pressing `X`.
 
 ![image](https://user-images.githubusercontent.com/32989873/203649759-8547cfb1-5fad-49f2-9584-79a38bb873db.png)
 
@@ -72,7 +78,7 @@ Click the `Pencil Tool`, or select it by pressing `N`, and start drawing!
 
 ![image](https://user-images.githubusercontent.com/32989873/203650330-848a31b1-9d1a-4ac6-ae94-19cf1a9bd11d.png)
 
-After you're done drawing, make sure to fill in any areas you want to be transparent with this magenta.
+After you're done drawing, make sure to draw any areas you want to be transparent with the magenta mentioned earlier.
 
 ![image](https://user-images.githubusercontent.com/32989873/203650431-1570439c-eaee-4441-a00f-4ed4e27b3197.png)
 
