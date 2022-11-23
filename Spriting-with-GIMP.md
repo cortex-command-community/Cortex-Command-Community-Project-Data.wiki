@@ -14,15 +14,24 @@ The reason why you should use GIMP instead of Paint/Paint3D/Paint.net/etc. is be
 
 If your image isn't in indexed color mode, it'll look corrupted in-game.
 
-Pixels in most images are stored using one byte (256 values) for the red channel, one for the green channel, and one for the blue channel, totaling 3 bytes (16 million values).
+# But why does the game use indexed color mode
 
-CCCP's indexed images however only use 1 byte per pixel. This means its images are thrice as small, but it also means that you can only draw sprites with the 256 colors of the game's palette.
+Pixels in most images are stored using one byte (256 values) for the red channel, one for the green channel, one for the blue channel, and one for the alpha channel, totaling 4 bytes (16 million colors).
+
+CCCP's indexed images however only use 1 byte per pixel. This means its images take up 4 times less storage space! It also means that *only* the 256 colors of the game's palette can be used in sprites.
+
+This is quite limiting because the palette wasn't made very well and misses a lot of normal colors, but it also creates the CC look that we all love, and it means that mods won't ever clash too much in style.
+
+The magenta color in the palette's top-left corner is what you use in order to indicate which pixels you want to be transparent.
+
+The reason 
+![image](https://user-images.githubusercontent.com/32989873/203647086-11bce426-7366-4fab-8a33-0c24fbf96d8e.png)
 
 # Getting started
 
-[Download GIMP](https://www.gimp.org/downloads/).
+First off, [download GIMP](https://www.gimp.org/downloads/).
 
-Let's say we want to draw this sprite:
+Let's say we want to draw this sprite.
 
 ![checkbox001 - Copy](https://user-images.githubusercontent.com/32989873/203626729-1a359378-ef56-4bf6-b28c-e151ea895e71.png)
 
@@ -40,6 +49,20 @@ Zoom into the color palette area in the top-left of the image by holding the `Ct
 
 ![image](https://user-images.githubusercontent.com/32989873/203639877-1a3b5be1-040f-46ef-b794-949b18f7d781.png)
 
-Pick a color to draw with by clicking the `Windows` button at the top of GIMP, then `Dockable Dialogs` and then picking `Tool Options` at the top.
+If you don't see a GIMP window called `Toolbox` yet, click the `Windows` button at the top of GIMP and click `New Toolbox`.
 
-![image](https://user-images.githubusercontent.com/32989873/203640147-e94c6c65-787a-42a9-bb21-a73a4437cea1.png)
+![image](https://user-images.githubusercontent.com/32989873/203645460-fead95b0-ddd9-4e21-8233-07268e209970.png)
+
+When hovering over any tool its shortcut will be displayed; it says it's `O` for the color picker.
+
+Select the `Color Picker Tool`.
+
+![image](https://user-images.githubusercontent.com/32989873/203645954-aef9d765-4e84-422c-a6f1-58c74f1e3c7f.png)
+
+Click any color in your image. It will show up as the top colored rectangle, red in my case.
+
+![image](https://user-images.githubusercontent.com/32989873/203648272-d59ea2b3-e347-495d-a57e-4690d7ee6662.png)
+
+Click the arrow in the top-right of this image to swap your color with your stored one, and then click a different color in your image.
+
+![image](https://user-images.githubusercontent.com/32989873/203648999-37398168-347a-4a53-9a44-aa4391faaceb.png)
