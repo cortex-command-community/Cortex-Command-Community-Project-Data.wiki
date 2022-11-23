@@ -6,7 +6,7 @@ This is GIMP.
 
 GIMP is completely free and one of the few programs that can be used to create sprites for CCCP, but it's often a daunting program to learn for newcomers.
 
-The upside is that you need less than 1% of what GIMP's capable of in order to sprite like a pro for CCCP, and this tutorial has an image for every step, but if you get stuck please do tell me where on Discord (#MyNameIsTrez1585) so I can prevent future people from getting stuck. :)
+The upside is that you need less than 1% of what GIMP's capable of in order to sprite like a pro for CCCP, and this tutorial uses screenshots every step of the way. If you do manage to get stuck, please do tell me where via Discord (#MyNameIsTrez1585) so I can improve this tutorial. :)
 
 # Why GIMP
 
