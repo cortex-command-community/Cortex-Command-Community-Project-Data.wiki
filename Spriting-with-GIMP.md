@@ -10,7 +10,7 @@ The upside is that you need less than 1% of what GIMP's capable of in order to s
 
 # Why GIMP
 
-The reason why you should use GIMP instead of Paint/Paint3D/Paint.net/etc. is because those other programs don't support indexed color mode.
+The reason why you should use GIMP instead of MS Paint / Paint3D / Paint.net / etc. is because those other programs don't support indexed color mode.
 
 If your image isn't in indexed color mode, it'll look corrupted in-game.
 
