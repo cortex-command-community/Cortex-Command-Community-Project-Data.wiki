@@ -16,7 +16,7 @@ If your image isn't in indexed color mode, it'll look corrupted in-game.
 
 # But why does the game use indexed color mode
 
-Pixels in most images are stored using one byte (256 values) for the red channel, one for the green channel, one for the blue channel, and one for the alpha channel, totaling 4 bytes (16 million colors).
+Pixels in most images are stored using one byte (256 values) for the red channel, one for the green channel, one for the blue channel, and one for the alpha channel, totaling 4 bytes (16 million colors and 256 transparency levels).
 
 CCCP's indexed images however only use 1 byte per pixel. This means its images take up 4 times less storage space! It also means that *only* the 256 colors of the game's palette can be used in sprites.
 
