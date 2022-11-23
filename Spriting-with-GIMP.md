@@ -20,7 +20,7 @@ Pixels in most images are stored using RGBA, which have one byte (256 values) fo
 
 CCCP's indexed images however only use 1 byte *per pixel*. This means its images take up 4 times less storage space! It also means that *only* the 256 colors in the game's palette can be used in sprites.
 
-This is quite limiting because the palette wasn't made very well and misses a lot of normal colors, but it also creates the CC look that we all love, and it means that mods won't ever clash too much in style.
+This is quite limiting because the palette wasn't made very well and misses a lot of normal colors, but it creates the CC look that we all love, and it also means that mods won't ever visually clash too much in style.
 
 The magenta color in the palette's top-left corner is what you use in order to indicate which pixels you want to be transparent.
 
