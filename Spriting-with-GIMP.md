@@ -34,7 +34,7 @@ Let's say we want to draw this sprite.
 
 ![checkbox001 - Copy](https://user-images.githubusercontent.com/32989873/203626729-1a359378-ef56-4bf6-b28c-e151ea895e71.png)
 
-Right-click this empty spritesheet and select `Save image as...`
+Right-click the empty spritesheet below and select `Save image as...`
 
 Note: **_DO NOT_** use the `Copy image` option since it doesn't retain the image's palette, breaking the image.
 
