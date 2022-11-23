@@ -84,7 +84,11 @@ You can drag the edges and corners of your selected area if you want to change i
 
 ![image](https://user-images.githubusercontent.com/32989873/203650869-4ba14292-3fa4-4326-976b-334fe1129c7d.png)
 
-Save the image by overwriting the original file.
+Now click the `Image` button at the top of GIMP and click `Crop to Selection`.
+
+![image](https://user-images.githubusercontent.com/32989873/203651988-e2be8da5-4773-47c4-8549-dc46b1055c0b.png)
+
+Save the image by clicking `Overwrite sprite.png`.
 
 ![image](https://user-images.githubusercontent.com/32989873/203651171-83288f8d-abd8-4f97-8f9e-13b6ca3c5da8.png)
 
