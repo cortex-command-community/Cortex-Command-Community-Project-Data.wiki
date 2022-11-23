@@ -24,7 +24,6 @@ This is quite limiting because the palette wasn't made very well and misses a lo
 
 The magenta color in the palette's top-left corner is what you use in order to indicate which pixels you want to be transparent.
 
-The reason 
 ![image](https://user-images.githubusercontent.com/32989873/203647086-11bce426-7366-4fab-8a33-0c24fbf96d8e.png)
 
 # Getting started
@@ -59,10 +58,38 @@ Select the `Color Picker Tool`.
 
 ![image](https://user-images.githubusercontent.com/32989873/203645954-aef9d765-4e84-422c-a6f1-58c74f1e3c7f.png)
 
-Click any color in your image. It will show up as the top colored rectangle, red in my case.
+Click any color in your image. It will show up as the top colored rectangle, which is light green in my case.
 
-![image](https://user-images.githubusercontent.com/32989873/203648272-d59ea2b3-e347-495d-a57e-4690d7ee6662.png)
+![image](https://user-images.githubusercontent.com/32989873/203649633-3b46674a-e6ad-4eda-a62f-cebe396c23fb.png)
 
-Click the arrow in the top-right of this image to swap your color with your stored one, and then click a different color in your image.
+Click the arrow in the top-right of this image to swap your current color with your stored one, and then click a different color in your image.
 
-![image](https://user-images.githubusercontent.com/32989873/203648999-37398168-347a-4a53-9a44-aa4391faaceb.png)
+![image](https://user-images.githubusercontent.com/32989873/203649759-8547cfb1-5fad-49f2-9584-79a38bb873db.png)
+
+Click the `Pencil Tool`, or select it by pressing `N`, and start drawing!
+
+![image](https://user-images.githubusercontent.com/32989873/203649920-7e673f45-a2d4-4254-bcb2-8d962267a100.png)
+
+![image](https://user-images.githubusercontent.com/32989873/203650330-848a31b1-9d1a-4ac6-ae94-19cf1a9bd11d.png)
+
+After you're done drawing, make sure to fill in any areas you want to be transparent with this magenta.
+
+![image](https://user-images.githubusercontent.com/32989873/203650431-1570439c-eaee-4441-a00f-4ed4e27b3197.png)
+
+Click the `Rectangle Select Tool`, or select it by pressing `R`, and select the area of your image that you want to end up in your sprite.
+
+You can drag the edges and corners of your selected area if you want to change its size.
+
+![image](https://user-images.githubusercontent.com/32989873/203650833-822459f6-b89b-4558-9741-bf7e9956c8d8.png)
+
+![image](https://user-images.githubusercontent.com/32989873/203650869-4ba14292-3fa4-4326-976b-334fe1129c7d.png)
+
+Save the image by overwriting the original file.
+
+![image](https://user-images.githubusercontent.com/32989873/203651171-83288f8d-abd8-4f97-8f9e-13b6ca3c5da8.png)
+
+You can close GIMP now. When you get this popup just press `Discard Changes`.
+
+The only reason to use `Save As` is if you care about the GIMP-specific metadata of the image being lost, like layer information.
+
+![image](https://user-images.githubusercontent.com/32989873/203651255-1b42d720-b8d3-4d81-8103-212969e6537d.png)
