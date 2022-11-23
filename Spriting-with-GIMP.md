@@ -78,7 +78,7 @@ Click the `Pencil Tool`, or select it by pressing `N`, and start drawing!
 
 ![image](https://user-images.githubusercontent.com/32989873/203650330-848a31b1-9d1a-4ac6-ae94-19cf1a9bd11d.png)
 
-After you're done drawing, make sure to draw any areas you want to be transparent with the magenta mentioned earlier.
+After you're done drawing, make sure to draw any areas you want to be transparent with the magenta color mentioned earlier.
 
 ![image](https://user-images.githubusercontent.com/32989873/203650431-1570439c-eaee-4441-a00f-4ed4e27b3197.png)
 
