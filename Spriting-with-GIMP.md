@@ -38,25 +38,25 @@ Right-click the empty spritesheet below and select `Save image as...`
 
 Note: **_DO NOT_** use the `Copy image` option since it doesn't retain the image's palette, breaking the image.
 
-![empty-spritesheet](https://user-images.githubusercontent.com/32989873/203638821-e46c71dc-b7d5-45bc-a810-e659ccad939a.png)
+![sprite](https://user-images.githubusercontent.com/32989873/203872269-86d28902-848a-4c18-b4b6-49ad26758e8b.png)
 
 Drop the downloaded image on top of GIMP to open it.
 
-![image](https://user-images.githubusercontent.com/32989873/203639982-f9b6bbfa-0d08-4e3d-8f5d-b813542d7728.png)
+![image](https://user-images.githubusercontent.com/32989873/203872722-4bf23194-b8b7-464b-a20f-dcedf5e85b5f.png)
 
 Zoom into the color palette area in the top-left of the image by holding the `Ctrl` key down and scrolling up and down with your mousewheel.
 
-![image](https://user-images.githubusercontent.com/32989873/203639877-1a3b5be1-040f-46ef-b794-949b18f7d781.png)
+![image](https://user-images.githubusercontent.com/32989873/203872754-11e3ee96-2f94-4a16-8d97-1756d7f12f99.png)
 
 If you don't see a GIMP window called `Toolbox` yet, click the `Windows` button at the top of GIMP and click `New Toolbox`.
 
-![image](https://user-images.githubusercontent.com/32989873/203645460-fead95b0-ddd9-4e21-8233-07268e209970.png)
+![image](https://user-images.githubusercontent.com/32989873/203872776-3fff6c24-15e5-4d03-be56-10db3c1599aa.png)
 
 When hovering over any tool its shortcut will be displayed; it says it's `O` for the color picker.
 
 Select the `Color Picker Tool`.
 
-![image](https://user-images.githubusercontent.com/32989873/203645954-aef9d765-4e84-422c-a6f1-58c74f1e3c7f.png)
+![image](https://user-images.githubusercontent.com/32989873/203872958-ca7e481f-b282-4f7a-93e2-a66d66e7a782.png)
 
 Click any color in your image. It will show up as the top colored rectangle, which is light green in my case.
 
