@@ -25,7 +25,7 @@
 	**(WARNING)** if your device is a `ThrownDevice` instead of a `TDExplosive`, then you must also input this custom value:  
 	```
 	AddCustomValue = NumberValue
-		ThrownDevice = 1
+		IsThrownDevice = 1
 	```
 
 4. Modify values as needed:  
