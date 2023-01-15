@@ -22,7 +22,7 @@ yes, save changes.
 Add the line "SupportedGameVersion = Pre-Release 4.0" in my case, but again, this will be different for you.
 Hit Ctrl + S to save it.
 
-If you now boot game
+And if you now boot game
 
 you can hit space to skip the intro.
 
@@ -46,7 +46,7 @@ There's a whole load of text here, but you can minimize it all by just hitting C
 
 And now you can open the lines like they're folders.
 
-So, click here and go down to RateOfFire and bump it up, and ReloadTime, set it to zero
+So, click here and go down to RateOfFire and bump it up, and ReloadTime, set it to 0.
 
 Hit Ctrl + S.
 
@@ -58,19 +58,19 @@ And now we're going to replace all references of coalition.rte with mymod.rte.
 
 Done.
 
-And in order to make the booting faster, so you don't have to look at the startup
+And in order to make the booting faster, so you don't have to look at the startup,
 
 you can just go to here, file, open file, go to Base.rte, Settings.ini, open.
 
-If you scroll down a bit you'll see default activity settings.
+If you scroll down a bit you'll see "Default Activity Settings".
 
 LaunchIntoActivity is 0; we're going to set that to 1.
 
 Hit Ctrl + S to save it.
 
-And the DefaultActivityType, etc., this can be customized but I've chosen this,
+And the DefaultActivityType, etc., this can be customized but I've chosen this.
 
-so launch into Ketanot Hills in Skirmish Defense.
+So launch into Ketanot Hills in Skirmish Defense.
 
 And if we now open the game
 
@@ -84,9 +84,10 @@ Very chaotic
 
 So now you've made your first mod, and of course it's still pretty much a copy of Coalition, but that's fine.
 
-You could start removing files, you could start adding files, it's all basically just down INI.
+You could start removing files, you could start adding files, it's all basically just down to INI.
 
-You don't need to learn Lua. Lua is just for the advanced stuff. INI is pretty much the bread and butter of the game.
+You don't need to learn Lua. Lua is just for the advanced stuff.
+INI is pretty much the bread and butter of the game.
 
 And once you want to start spriting you'll want to probably use GIMP, and I'll make a tutorial for that next time.
 
