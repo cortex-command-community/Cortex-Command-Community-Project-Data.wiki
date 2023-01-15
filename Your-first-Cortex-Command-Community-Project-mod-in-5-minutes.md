@@ -1,7 +1,10 @@
 # TODO
 
-This is the transcript of my video. I'll be rewriting this into an actual text tutorial:
-https://youtu.be/f5t8l9SxZns
+This is the transcript of my video. I'll be rewriting this into an actual text tutorial.
+
+Clicking this image redirects you to the YouTube video:
+
+[![Thumbnail of the YouTube video of this article.](http://img.youtube.com/vi/f5t8l9SxZns/0.jpg)](https://youtu.be/f5t8l9SxZns "Your first Cortex Command Community Project mod in 5 minutes")
 
 # Transcript
 
