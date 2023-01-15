@@ -1,45 +1,38 @@
-# TODO
+# As seen on YouTube
 
-This is the transcript of my video. I'll be rewriting this into an actual text tutorial.
-
-Clicking this image redirects you to the YouTube video:
+Click this image to be redirected to the YouTube video:
 
 [![Thumbnail of the YouTube video of this article.](http://img.youtube.com/vi/f5t8l9SxZns/0.jpg)](https://youtu.be/f5t8l9SxZns "Your first Cortex Command Community Project mod in 5 minutes")
 
-# Transcript
+# The YouTube tutorial in text form
 
-Hi. Today I'll be showing you how to create your first Cortex Command Community Project mod within 5 minutes.
+Start off by opening your game directory.
 
-Start off by opening your game directory, then clicking the Coalition.rte folder, hitting Ctrl + C to copy it and Ctrl + V to paste it, and then renaming it with F2 to mymod.rte, and it has to end with .rte.
+![image](https://user-images.githubusercontent.com/32989873/212571196-9ad43dd6-c66e-4fbc-961f-2d7f831a6c80.png)
+
+Click the Coalition.rte folder, hit Ctrl + C to copy it and Ctrl + V to paste it, and then rename it with F2 to mymod.rte. The mod's name has to end with ".rte".
+
+![image](https://user-images.githubusercontent.com/32989873/212571234-ed8960c7-30f8-4705-b631-f79079f418ac.png)
 
 If you now open the game you'll see the error message "mymod.rte does not specify a supported Cortex Command version, so it is not compatible with this version of Cortex Command".
 
-So, this error means that the mod didn't specify which game version it is for, and in this case it should be specifying Pre-Release 4.0, but in your case this will be different. So, remember what it says right here for you.
+So, this error means that the mod didn't specify which game version it is for, and in my case it should be specifying Pre-Release 4.0, but in your case this will be different. So, remember what it says right here for you.
 
-Okay, so, we're going to edit the mod so it includes the version and we're going to do that by going to vscode.dev, opening the folder of the mod, and opening Index.ini, which is where the game will start looking at your mod, and this is where all the metadata about your mod is.
+To edit the mod so it includes the version we're going to go to the website `vscode.dev`. Open the folder of the mod, and open Index.ini, which is where the game will start looking at your mod, and this is also where you give the game general information about your mod.
 
-So
+Add the line "SupportedGameVersion = Pre-Release 4.0" in my case, but again, this will be different for you. Hit Ctrl + S to save it.
 
-yes, save changes.
+If you now boot game, you can hit space to skip the intro.
 
-Add the line "SupportedGameVersion = Pre-Release 4.0" in my case, but again, this will be different for you.
-Hit Ctrl + S to save it.
+Go into one of the scenarios and you'll see two copies of Coalition in the buy menu.
 
-And if you now boot game
-
-you can hit space to skip the intro.
-
-Go into one of the scenarios
-
-and you'll see two copies of Coalition. One up here, one down here.
+![two-coalition-factions](https://user-images.githubusercontent.com/32989873/212571103-7aa6d8b6-a52b-4db2-bcac-43709d78ef23.png)
 
 The bottom one is yours, so we're going to edit it so it isn't a simple copy.
 
-Just start off by changing the name.
+Start off by changing the name and the description. Hit Ctrl + S to save it.
 
-And the description.
-
-Hit Ctrl + S to save it.
+![image](https://user-images.githubusercontent.com/32989873/212571167-566baa5c-9275-4970-86a9-42ff1a6ba55d.png)
 
 Now we're going to do something fun, like changing one of the weapons to be very very overpowered.
 
