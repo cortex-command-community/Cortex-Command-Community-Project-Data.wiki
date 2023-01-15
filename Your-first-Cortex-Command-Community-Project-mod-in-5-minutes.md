@@ -9,7 +9,7 @@ Hi. Today I'll be showing you how to create your first Cortex Command Community 
 
 Start off by opening your game directory, then clicking the Coalition.rte folder, hitting Ctrl + C to copy it and Ctrl + V to paste it, and then renaming it with F2 to mymod.rte, and it has to end with .rte.
 
-If you now open the game you'll see the error message "mymod.rte does not specify supported Cortex Command version, so it is not compatible with this version of Cortex Command".
+If you now open the game you'll see the error message "mymod.rte does not specify a supported Cortex Command version, so it is not compatible with this version of Cortex Command".
 
 So, this error means that the mod didn't specify which game version it is for, and in this case it should be specifying Pre-Release 4.0, but in your case this will be different. So, remember what it says right here for you.
 
