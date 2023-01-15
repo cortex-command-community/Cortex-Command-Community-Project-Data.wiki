@@ -7,7 +7,7 @@ https://youtu.be/f5t8l9SxZns
 
 Hi. Today I'll be showing you how to create your first Cortex Command Community Project mod within 5 minutes.
 
-Start off by opening your game directory, then clicking the Coalition.rte folder, hitting Ctrl + C to copy it and Ctrl + V to paste it, and then renaming it to mymod.rte, and it has to end at .rte.
+Start off by opening your game directory, then clicking the Coalition.rte folder, hitting Ctrl + C to copy it and Ctrl + V to paste it, and then renaming it with F2 to mymod.rte, and it has to end with .rte.
 
 If you now open the game you'll see the error message "mymod.rte does not specify supported Cortex Command version, so it is not compatible with this version of Cortex Command".
 
