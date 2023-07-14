@@ -34,11 +34,19 @@ Let's say we want to draw this sprite.
 
 ![checkbox001 - Copy](https://user-images.githubusercontent.com/32989873/203626729-1a359378-ef56-4bf6-b28c-e151ea895e71.png)
 
-Right-click the empty spritesheet below and select `Save image as...`
+You'll need to use the game's palette, but I've written a program called Pixel Sorter which, duh, sorted its pixels.
+
+You can choose to use either the original 16x16 palette version, the 32x32, or the 64x64 version:
+
+Choose one of them, right-click it, and select `Save image as...`
 
 Note: **_DO NOT_** use the `Copy image` option since it doesn't retain the image's palette, breaking the image.
 
-![sprite](https://user-images.githubusercontent.com/32989873/203872269-86d28902-848a-4c18-b4b6-49ad26758e8b.png)
+![16x16](https://github.com/cortex-command-community/Cortex-Command-Community-Project-Data/assets/32989873/64ada3c3-9415-4ea6-a389-0428a60f6f02)
+
+![32x32](https://github.com/cortex-command-community/Cortex-Command-Community-Project-Data/assets/32989873/3fede1cb-76d7-4b3f-afd9-54c10ca1376c)
+
+![64x64](https://github.com/cortex-command-community/Cortex-Command-Community-Project-Data/assets/32989873/d6006580-e599-4972-b400-8fff30f2e1fb)
 
 Drop the downloaded image on top of GIMP to open it.
 
