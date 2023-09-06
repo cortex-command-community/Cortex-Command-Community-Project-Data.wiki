@@ -29,3 +29,7 @@ To load a trace to compare simply use the compare button and follow directions.
 
 # Tracy Documentation
 For much more (possibly too much) information and a lesson on profiling read the tracy manual [Documentation](https://github.com/wolfpld/tracy/releases/latest/download/tracy.pdf) (lua documentation is on page 41-42)
+
+# Troubleshooting
+## Marked up zones are just one giant blob
+You missed some return paths or you have errors in your code causing your marked up region to exit early. Check the console for errors (first) and check that all return paths have a ZoneEnd before them.
