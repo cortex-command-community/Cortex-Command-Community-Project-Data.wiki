@@ -33,3 +33,9 @@ For much more (possibly too much) information and a lesson on profiling read the
 # Troubleshooting
 ## Marked up zones are just one giant blob
 You missed some return paths or you have errors in your code causing your marked up region to exit early. Check the console for errors (first) and check that all return paths have a ZoneEnd before them.
+
+## There's a billion layers of other stuff I don't need to see
+Go to `Options` and uncheck Draw ghost zones.
+
+## Nothing is showing up
+Check that the code you're profiling is actually runngning.
